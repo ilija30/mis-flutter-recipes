@@ -1,18 +1,38 @@
-# flutter_application_2
+# Рецепти (Recipes)
 
-A new Flutter project.
+A Flutter app for the Mobile Information Systems (MIS) lab. It shows recipes from [TheMealDB API](https://www.themealdb.com/api.php).
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- A list of meal categories, each showing the name, image and a short description, with search by name
+- A grid of all meals in the selected category, with search within that category
+- A detail screen for each recipe, with the photo, ingredients and measures, instructions and a YouTube link (if there is one)
+- A **shuffle** button in the app bar that opens a random recipe
+- An error message with a **Retry** button when there is no internet connection
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+| Categories | Meals in a category | Meal search |
+|:---:|:---:|:---:|
+| <img src="screenshots/categories.png" width="250"> | <img src="screenshots/meals.png" width="250"> | <img src="screenshots/search.png" width="250"> |
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# mis-flutter-recipes
+| Recipe | Instructions | Random recipe |
+|:---:|:---:|:---:|
+| <img src="screenshots/recipe.png" width="250"> | <img src="screenshots/instructions.png" width="250"> | <img src="screenshots/random.png" width="250"> |
+
+## Project structure
+
+```
+lib/
+├── models/     data classes for categories, meals and recipes
+├── screens/    categories, meals and recipe screens
+├── services/   API calls to TheMealDB
+└── widgets/    cards, search field, ingredient list and messages
+```
+
+## Running the app
+
+```bash
+flutter pub get
+flutter run
+```
